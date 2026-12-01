@@ -1,0 +1,7 @@
+python311.zip
+.
+Lib\site-packages
+
+# 启用 site 模块，使 Lib\site-packages 中的 numpy / Pillow 可被导入。
+# 本目录为随包携带的隔离环境，不读取系统 Python 的 site-packages。
+import site

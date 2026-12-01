@@ -1,0 +1,14 @@
+{
+  "file": "/workspace/CadVideo/tests/demo.cvd",
+  "source": "/tmp/cadvideo_test.avi",
+  "cols": 160,
+  "rows": 90,
+  "fps": 15.0,
+  "frames": 20,
+  "palette": 256,
+  "paletteMode": "cube",
+  "seconds": 1.2667,
+  "bytes": 484212,
+  "blocksAvg": 2415.5,
+  "blocksMax": 2707
+}
