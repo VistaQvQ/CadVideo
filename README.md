@@ -1,7 +1,7 @@
 # CadVideo — 在 AutoCAD 中播放视频
 
 参考 [mihonder/AutoCAD-CS](https://github.com/mihonder/AutoCAD-CS) 的渲染管线实现的视频播放插件。视频不是以「嵌入对象」方式播放，而是把每一帧转换成带真彩色的三角形网格，通过 AutoCAD 自身的 `DrawableOverrule.WorldDraw → Geometry.Shell` 直接绘制到当前视图。
-本仓库所有代码由Workbuddy基于hy4flash模型创建
+## 本仓库所有代码由Workbuddy基于hy4flash模型创建
 ## 1. 渲染机制
 
 | 环节 | AutoCAD-CS 的做法 | 本插件的对应实现 |
